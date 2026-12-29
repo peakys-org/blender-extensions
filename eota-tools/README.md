@@ -46,7 +46,7 @@ repo_dir = repo.directory
 # リポジトリに含まれるエクステンションのうち、未インストールのものをすべてインストール
 bpy.ops.extensions.repo_sync(repo_directory=repo_dir)
 pkg_ids = sorted({p["id"] for p in json.load(urllib.request.urlopen(url))["data"]})
-[bpy.ops.extensions.package_install(repo_directory=repo_dir, pkg_id=i) for i in pkg_ids if not os.path.isdir(os.path.join(repo_dir, i))]
+[bpy.ops.extensions.package_install(repo_directory=repo_dir, pkg_id=i) for i in pkg_ids]
 
 # プリファレンスを保存
 bpy.ops.wm.save_userpref()

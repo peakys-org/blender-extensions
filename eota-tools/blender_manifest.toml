@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "eota_tools"
+version = "2.0.0"
+name = "EOTA Tools"
+tagline = "Create BG Layout"
+maintainer = "EOTA, Peakys 加藤宏怜(@katohirosato)"
+type = "add-on"
+website = "https://github.com/peakys-org/BlenderEOTAToolsTrial"
+tags = ["3D View", "Render", "Camera", "Bake"]
+blender_version_min = "5.0.0"
+license = [
+  "Proprietary: All rights reserved by EOTA.",
+]
+copyright = [
+  "2020 EOTA Inc.",
+]

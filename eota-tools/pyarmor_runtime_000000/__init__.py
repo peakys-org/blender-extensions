@@ -1,4 +1,4 @@
-# Pyarmor 9.3.2 (trial), 000000, 2026-12-29T16:55:49.624454
+# Pyarmor 9.3.2 (trial), 000000, 2026-12-29T17:04:46.859791
 from sys import version_info as py_version
 def __pyarmor__():
     import platform
